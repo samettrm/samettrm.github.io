@@ -45,14 +45,14 @@
   </header>
   <main>
 <h1>Siper — Privacy Policy</h1>
-<p><strong>Effective date:</strong> 11 August 2026 · <strong>Last updated:</strong> 15 November 2026<br>
+<p><strong>Effective date:</strong> 11 August 2026 · <strong>Last updated:</strong> 20 December 2026<br>
 <strong>Controller:</strong> BUSATER YAZILIM A.Ş. — CULHA D:1 No:114-1, Etlik Mahallesi, Etlik Caddesi, Keçiören, 06010 Ankara, Türkiye<br>
 <strong>Email:</strong> bsdigitalapp@gmail.com</p>
 <h2>The short version</h2>
 <ul>
 <li><strong>Message content and the links you check are processed on your device and are never sent to Siper.</strong> Sender and caller numbers are processed on your device too; only <strong>a number you block or report as spam</strong> is sent to our server without your identity, if community reports are on (the default, §2a).</li>
 <li>Signing in is optional. If you sign in with Apple or Google, we do not store your name or email address; we keep only a pseudonymous account ID.</li>
-<li>To improve the app we measure usage with a pseudonymous installation ID: which screens are opened, which features are used. We do not sell data. Without Siper Pro the app shows ads from Google AdMob (§5a); with Siper Pro there are no ads at all.</li>
+<li>To improve the app we measure usage with a pseudonymous installation ID: which screens are opened, which features are used. We do not sell data. The app shows no ads (§5a).</li>
 <li>The Siper Pro subscription is purchased through the App Store or Google Play; RevenueCat provides the subscription infrastructure.</li>
 </ul>
 <h2>1. What stays on your device</h2>
@@ -84,7 +84,7 @@
 <tr><td>Community reports: a number you block or report and your vote (spam / not spam), with the pseudonymous installation ID (§2a)</td><td>Blocking spam numbers for all Siper Pro users</td><td>90 days</td></tr>
 <tr><td>Notification token (Firebase Cloud Messaging), app version and build, device language — only if notifications are allowed</td><td>Sending a single notification when a new version is available in the store: "A new update is available. Tap to update."</td><td>Deleted after 180 days without opening the app, and when you delete your installation or account</td></tr>
 </tbody></table>
-<p>Measurement is first-party: we use no third-party analytics library and we do not use these records to track you across other apps or websites. Advertising is described separately in §5a. Development and test installations are kept separate from real usage data.</p>
+<p>Measurement is first-party: we use no third-party analytics library (crash reports are described in §5) and we do not use these records to track you across other apps or websites. Development and test installations are kept separate from real usage data.</p>
 <h3>2a. Community reports (on by default)</h3>
 <p>When you block a number in Siper (Lists, Activity, or <strong>Block</strong> in the call notification) or report it as spam with Siper from Recents on iPhone, that number and your vote are sent to our server with your pseudonymous installation ID. When you say “Not spam”, a counter-vote is sent. <strong>Message content, your contacts, your name and your email address are never sent.</strong></p>
 <ul>
@@ -105,7 +105,7 @@
 <li>We use data received from Google only for sign-in; we do not use it for advertising, sell it or share it. Our use complies with the Google API Services User Data Policy, including the Limited Use requirements.</li>
 </ul>
 <h2>4. Subscription and purchases</h2>
-<p>Siper Pro is a yearly auto-renewing subscription purchased through the App Store or Google Play. Your payment details stay with Apple or Google; we never see them. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> provides the subscription infrastructure: it receives the store's purchase record and Siper's pseudonymous installation ID (or, if you signed in, the random ID of your account, §3), tells the app whether your subscription is active, and forwards purchase events (product, price, currency, country, store, time) to our server. You manage and cancel the subscription in your App Store or Google Play account settings.</p>
+<p>Siper Pro is a monthly or yearly auto-renewing subscription, or a one-time lifetime purchase, bought through the App Store or Google Play. Your payment details stay with Apple or Google; we never see them. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> provides the subscription infrastructure: it receives the store's purchase record and Siper's pseudonymous installation ID (or, if you signed in, the random ID of your account, §3), tells the app whether your subscription is active, and forwards purchase events (product, price, currency, country, store, time) to our server. You manage and cancel the subscription in your App Store or Google Play account settings.</p>
 <h3>4.1 Earlier purchases on Android</h3>
 <p>If you bought Siper on Google Play when it was a paid app, the app verifies this with Google Play Integrity: a token signed by Google is sent to our server, and our server asks Google whether this installation is licensed. We use only that result; if it is licensed, a lifetime Siper Pro entitlement is assigned to your pseudonymous ID at RevenueCat.</p>
 <h2>5. Other network requests and service providers</h2>
@@ -116,16 +116,11 @@
 <li><strong>Cloudflare</strong> — hosts our server. It technically processes your IP address while connecting; we do not store IP addresses.</li>
 <li><strong>RevenueCat</strong> — subscription infrastructure (§4).</li>
 <li><strong>Apple</strong> — App Store, Sign in with Apple, the in-app rating prompt.</li>
-<li><strong>Google</strong> — Google Play, Sign in with Google, Play Integrity, the in-app rating prompt, Firebase Cloud Messaging (update notifications) and AdMob (ads, §5a).</li>
+<li><strong>Google</strong> — Google Play, Sign in with Google, Play Integrity, the in-app rating prompt, Firebase Cloud Messaging (update notifications).</li>
+<li><strong>Sentry</strong> (servers in the EU) — crash and error reports: device model, operating-system and app version, the error type and where in the app it happened. No message content, numbers, links, name or e-mail address; not linked to your identity.</li>
 </ul>
-<h3>5a. Advertising (without Siper Pro)</h3>
-<p>Users without Siper Pro see ads served by <strong>Google AdMob</strong>: an ad when the app opens or returns to the foreground, banners, an occasional full-screen ad when you switch tabs, and an optional rewarded ad you start yourself (it gives 10 minutes without ads). <strong>Siper Pro users see no ads.</strong></p>
-<ul>
-<li><strong>What Google receives:</strong> device and app information, IP address, approximate location derived from it, ad interactions and, where permitted, the advertising identifier — on iPhone only if you allow it in Apple's tracking prompt; on Android unless you delete or reset it in your device settings.</li>
-<li><strong>Consent:</strong> in the EEA, the UK and Switzerland, Google's consent form asks for your choice before ads are requested. On iPhone, if you do not allow tracking, ads are not personalised. You can change your choice in your device's privacy settings.</li>
-<li><strong>Never shared with advertisers:</strong> message content, contacts, the numbers and links you check, and your lists. Siper does not send Google any of this.</li>
-<li>Google processes this data under its own policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
-</ul>
+<h3>5a. Advertising</h3>
+<p>From version 1.0.2 (iPhone) and 1.6 (Android) Siper shows <strong>no ads</strong>, contains no advertising library and does not read the advertising identifier. Earlier versions showed Google AdMob ads to users without Siper Pro; updating the app removes them. Message content, contacts, the numbers and links you check, and your lists were never shared with advertisers.</p>
 <p>These providers' servers may be located outside Türkiye (for example in the European Union and the United States). Data is transferred only for the purposes described in this policy.</p>
 <h2>6. Android default SMS app</h2>
 <p>On Android, Siper asks to become your <strong>default SMS app</strong>. The operating system requires this: only the default app can see an incoming message <strong>before</strong> it reaches your inbox, which is what makes real quarantine possible.</p>
@@ -147,7 +142,7 @@
 </ul>
 <h2>8. What we do not do</h2>
 <ul>
-<li>No ads at all for Siper Pro users</li>
+<li>No ads</li>
 <li>No message content, contacts, checked numbers or links shared with advertisers</li>
 <li>No third-party analytics, crash-reporting or attribution SDKs</li>
 <li>No sale of personal data</li>
