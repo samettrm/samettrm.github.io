@@ -1,4 +1,4 @@
-/* Royal Citadel yasal ve destek sayfaları. Renkler oyunun kendisinden: deniz yeşili, kireçtaşı, altın. */
+/* Castle Isolde yasal ve destek sayfaları. Renkler oyunun kendisinden: deniz yeşili, kireçtaşı, altın. */
 :root { --deniz:#0F4F57; --deniz-2:#0B6A75; --altin:#D9A21B; --tas:#F7F1E4; --cizgi:#DDD0B6; --yazi:#26231D; --soluk:#5A5346; }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
