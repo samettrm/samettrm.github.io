@@ -1,0 +1,25 @@
+/* Royal Citadel yasal ve destek sayfaları. Renkler oyunun kendisinden: deniz yeşili, kireçtaşı, altın. */
+:root { --deniz:#0F4F57; --deniz-2:#0B6A75; --altin:#D9A21B; --tas:#F7F1E4; --cizgi:#DDD0B6; --yazi:#26231D; --soluk:#5A5346; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--tas); color:var(--yazi); font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; }
+header { background:var(--deniz); border-bottom:4px solid var(--altin); padding:20px; text-align:center; }
+header img { display:inline-block; width:132px; height:auto; }
+main { max-width:720px; margin:0 auto; padding:24px 20px 56px; }
+.dil { margin:0; text-align:right; font-size:15px; }
+h1 { font-size:30px; line-height:1.2; margin:8px 0 6px; color:var(--deniz); }
+h2 { font-size:20px; line-height:1.3; margin:36px 0 8px; color:var(--deniz); }
+p, ul, ol { margin:0 0 14px; }
+ul, ol { padding-left:22px; }
+li { margin-bottom:6px; }
+a { color:var(--deniz-2); text-underline-offset:3px; }
+a:focus-visible { outline:3px solid var(--altin); outline-offset:2px; }
+.tarih { color:var(--soluk); font-size:15px; }
+.ozet { border-left:4px solid var(--altin); padding:2px 0 2px 16px; margin:20px 0; }
+.tablo { overflow-x:auto; margin:0 0 14px; }
+table { width:100%; border-collapse:collapse; font-size:16px; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px 10px 0; border-bottom:1px solid var(--cizgi); }
+th { color:var(--soluk); font-weight:600; }
+footer { border-top:1px solid var(--cizgi); margin-top:44px; padding-top:18px; font-size:15px; color:var(--soluk); }
+nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:12px; }
+@media (max-width:480px) { h1 { font-size:26px; } main { padding:20px 16px 48px; } }
