@@ -19,6 +19,13 @@
 <body>
 <header><a href="./index.html"><img src="./logo.png" width="560" height="418" alt="Castle Isolde"></a></header>
 <main>
+<section id="davet" class="davet" hidden>
+<h2 id="davet-baslik"></h2>
+<p id="davet-soz"></p>
+<p class="kod"><output id="davet-kod"></output> <button type="button" id="davet-kopya"></button></p>
+<p><a id="davet-ac" class="ac" href="#"></a></p>
+<p id="davet-kur"></p>
+</section>
 <h1>Castle Isolde: match 3 castle puzzle game</h1>
 <p>Queen Isolde has lost her citadel to the Ash Lord. Match three tiles to clear the marbles that block her way, bring down his towers and rebuild the castle on her island.</p>
 <h2>How it plays</h2>
@@ -28,6 +35,7 @@
 <li>In kingdom levels, matched tiles fly up and hit the enemy walls.</li>
 <li>Winning levels earns elixir, which builds the castle and the places around it.</li>
 </ul>
+<p>From level 21 you can join a team, chat with its members and ask for lives. Names and messages are filtered, and you can report or block a player.</p>
 <p>Levels work offline and an account is optional. If you sign in with Apple or Google, we receive an account identifier and your email address. We use them to keep your progress in your account, so you can continue on another phone, and to confirm that the account is yours when you write to us. Details are in the <a href="./privacy.html">Privacy Policy</a>.</p>
 <p>The game is in English, French, German, Spanish, Italian, Brazilian Portuguese and Turkish.</p>
 <h2>Release</h2>
@@ -41,5 +49,25 @@
 <p>© 2026 BUSATER YAZILIM A.Ş.</p>
 </footer>
 </main>
+<script>
+// Arkadaş daveti: kod adresin # sonrasındadır, sunucuya gitmez. Yalnız biçimi doğru olan kod gösterilir.
+(function () {
+  var m = /^#([A-Z0-9]{10}-[A-Z0-9]{6})$/.exec(location.hash.toUpperCase()); if (!m) return;
+  var soz = {
+    en: ['A friend invites you', 'Open the game to become friends. If it does not open, enter this code in the game: Profile, Friends, Add friend, Add by code.', 'Copy', 'Copied', 'Open the game', 'No game yet?', 'Get it on Google Play'],
+    tr: ['Bir arkadaşınız sizi davet ediyor', 'Arkadaş olmak için oyunu açın. Açılmazsa bu kodu oyunda yazın: Profil, Arkadaşlar, Arkadaş ekle, Kodla ekle.', 'Kopyala', 'Kopyalandı', 'Oyunu aç', 'Oyun yüklü değil mi?', "Google Play'den yükleyin"],
+    de: ['Ein Freund lädt dich ein', 'Öffne das Spiel, um Freunde zu werden. Falls es nicht aufgeht, gib diesen Code im Spiel ein: Profil, Freunde, Hinzufügen, Mit Code hinzufügen.', 'Kopieren', 'Kopiert', 'Spiel öffnen', 'Noch kein Spiel?', 'Bei Google Play laden'],
+    fr: ['Un ami vous invite', "Ouvrez le jeu pour devenir amis. S'il ne s'ouvre pas, entrez ce code dans le jeu : Profil, Amis, Ajouter, Ajouter par code.", 'Copier', 'Copié', 'Ouvrir le jeu', 'Pas encore le jeu ?', 'Obtenir sur Google Play'],
+    es: ['Un amigo te invita', 'Abre el juego para ser amigos. Si no se abre, escribe este código en el juego: Perfil, Amigos, Añadir amigo, Añadir con código.', 'Copiar', 'Copiado', 'Abrir el juego', '¿Aún no lo tienes?', 'Descargar en Google Play'],
+    it: ['Un amico ti invita', 'Apri il gioco per diventare amici. Se non si apre, inserisci questo codice nel gioco: Profilo, Amici, Aggiungi, Aggiungi con codice.', 'Copia', 'Copiato', 'Apri il gioco', 'Non hai ancora il gioco?', 'Scarica da Google Play'],
+    pt: ['Um amigo convida você', 'Abra o jogo para virar amigos. Se ele não abrir, digite este código no jogo: Perfil, Amigos, Adicionar, Adicionar por código.', 'Copiar', 'Copiado', 'Abrir o jogo', 'Ainda não tem o jogo?', 'Baixar no Google Play']
+  };
+  var dil = (navigator.language || 'en').slice(0, 2), s = soz[dil] ? soz[dil] : soz[dil = 'en'], al = function (id) { return document.getElementById(id); }, kod = m[1];
+  var a = document.createElement('a'); a.href = 'https://play.google.com/store/apps/details?id=com.busater.royalcitadel'; a.textContent = s[6];
+  al('davet').lang = dil; al('davet-baslik').textContent = s[0]; al('davet-soz').textContent = s[1]; al('davet-kod').textContent = kod; al('davet-kopya').textContent = s[2]; al('davet-ac').textContent = s[4]; al('davet-ac').href = 'castleisolde://davet/' + kod; al('davet-kur').append(s[5] + ' ', a);
+  al('davet-kopya').onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(kod).then(function () { al('davet-kopya').textContent = s[3]; }, function () { getSelection().selectAllChildren(al('davet-kod')); }); else getSelection().selectAllChildren(al('davet-kod')); };
+  al('davet').hidden = false;
+})();
+</script>
 </body>
 </html>

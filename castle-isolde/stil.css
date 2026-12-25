@@ -22,4 +22,9 @@ th, td { text-align:left; vertical-align:top; padding:10px 12px 10px 0; border-b
 th { color:var(--soluk); font-weight:600; }
 footer { border-top:1px solid var(--cizgi); margin-top:44px; padding-top:18px; font-size:15px; color:var(--soluk); }
 nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:12px; }
+.davet { border-bottom:1px solid var(--cizgi); margin-bottom:32px; padding-bottom:18px; }
+.davet h2 { font-size:28px; margin-top:8px; }
+.kod output { font-size:22px; font-weight:700; letter-spacing:.04em; user-select:all; margin-right:12px; }
+.davet button { font:inherit; min-height:44px; padding:8px 16px; color:var(--deniz-2); background:none; border:1px solid var(--deniz-2); border-radius:8px; cursor:pointer; }
+.ac { display:inline-block; min-height:44px; padding:10px 22px; color:#fff; background:var(--deniz); border-radius:8px; font-weight:600; text-decoration:none; }
 @media (max-width:480px) { h1 { font-size:26px; } main { padding:20px 16px 48px; } }
