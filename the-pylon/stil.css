@@ -14,6 +14,7 @@ li { margin-bottom:6px; }
 a { color:var(--bag); text-underline-offset:3px; }
 a:focus-visible { outline:3px solid var(--turkuaz); outline-offset:2px; }
 .tarih { color:var(--soluk); font-size:15px; }
+.dil { margin:0; text-align:right; font-size:15px; }
 .ozet { border-left:4px solid var(--turkuaz); padding:2px 0 2px 16px; margin:20px 0; }
 .tablo { overflow-x:auto; margin:0 0 14px; }
 table { width:100%; border-collapse:collapse; font-size:16px; }
