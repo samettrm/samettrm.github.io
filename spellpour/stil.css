@@ -1,0 +1,25 @@
+/* Spellpour yasal ve destek sayfaları. Renkler oyunun kendisinden: veri/renkler.json (zemin, panel, sarı, altın). */
+:root { color-scheme:dark; --zemin:#16083A; --cizgi:#522B7E; --baslik:#FFD84A; --bag:#D9B3FF; --yazi:#F6F0FF; --soluk:#C2B3DC; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--zemin); color:var(--yazi); font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans','Hiragino Sans','Apple SD Gothic Neo',Arial,sans-serif; }
+header { background:#2B0957; border-bottom:1px solid var(--cizgi); padding:16px 20px; text-align:center; }
+header a { color:#fff; font-size:22px; font-weight:700; text-decoration:none; }
+main, footer { max-width:720px; margin:0 auto; padding:24px 20px; }
+h1 { font-size:30px; line-height:1.2; margin:8px 0 6px; color:var(--baslik); overflow-wrap:anywhere; }
+h2 { font-size:20px; line-height:1.3; margin:36px 0 8px; }
+p, ul, ol { margin:0 0 14px; }
+ul, ol { padding-left:22px; }
+li { margin-bottom:6px; }
+strong { font-weight:600; color:#fff; }
+a { color:var(--bag); text-underline-offset:3px; overflow-wrap:anywhere; }
+a:focus-visible { outline:3px solid var(--baslik); outline-offset:2px; }
+.tarih { color:var(--soluk); font-size:15px; }
+.tablo { overflow-x:auto; margin:0 0 14px; }
+table { width:100%; border-collapse:collapse; font-size:16px; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px 10px 0; border-bottom:1px solid var(--cizgi); }
+th { color:var(--soluk); font-weight:600; }
+footer { border-top:1px solid var(--cizgi); font-size:15px; color:var(--soluk); padding-bottom:48px; }
+nav { display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:16px; }
+@media (max-width:620px) { thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } table, tbody, tr, td { display:block; } tr { padding:10px 0; border-bottom:1px solid var(--cizgi); } td { padding:0; border:0; color:var(--soluk); } td:first-child { color:#fff; font-weight:600; } }
+@media (max-width:480px) { h1 { font-size:26px; } main, footer { padding-left:16px; padding-right:16px; } }
